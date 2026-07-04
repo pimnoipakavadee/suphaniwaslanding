@@ -1,0 +1,17 @@
+/*
+ * Suphaniwas Group — Web Font Declarations
+ *
+ * ⚠️  FONT SUBSTITUTION NOTICE
+ * The brand uses proprietary Thai + Latin typefaces not available publicly.
+ * These Google Fonts are the closest approved substitutions:
+ *
+ *   Display / Headlines (Latin):  Cormorant Garamond
+ *     → Elegant, high-contrast serif. Evokes stability and premium trust.
+ *   Display / Headlines (Thai):   Noto Serif Thai
+ *     → Matching-weight Thai serif for bilingual headlines.
+ *   Body / UI (Thai + Latin):     Sarabun
+ *     → Clean, readable sans-serif designed for Thai/Latin co-composition.
+ *
+ * Ask the brand team for proprietary font files to replace these substitutions.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Sarabun:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Noto+Serif+Thai:wght@300;400;500;600;700&display=swap');
